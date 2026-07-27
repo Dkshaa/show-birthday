@@ -40,6 +40,7 @@ The app starts with the birthday data from `src/Data/data.js`. Users can remove 
 
 - `npm start` runs the app locally
 - `npm test` starts the test runner
+- `npm run test:ci` runs the test suite once for CI or local verification
 - `npm run build` creates a production build
 
 ## Testing
@@ -47,5 +48,5 @@ The app starts with the birthday data from `src/Data/data.js`. Users can remove 
 Run the test suite once with:
 
 ```bash
-npm test -- --watchAll=false
+npm run test:ci
 ```
